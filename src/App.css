@@ -1,0 +1,44 @@
+.todo-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #1e1e2f;
+  border-radius: 12px;
+}
+
+.todo-title {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  background: #2a2a3d;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.status-text {
+  text-align: center;
+  margin-top: 40px;
+  color: #fff;
+  font-size: 18px;
+}
+.todo-item-title {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  color: #fff;
+}
+
+.todo-item-desc {
+  margin: 0;
+  font-size: 13px;
+  color: #a0a0b0;
+}
